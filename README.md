@@ -1,16 +1,13 @@
-<img src="assets/header.png" alt="Ángel Abril — I build web apps for inventory, data dashboards and API integrations" width="100%">
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3D6BFF&center=true&vCenter=true&width=720&lines=Inventory+%26+point-of-sale+web+apps;Dashboards+that+explain+your+numbers;REST+APIs+that+connect+your+tools;Laravel+%C2%B7+Django+%C2%B7+React+%C2%B7+Flutter" alt="Inventory and point-of-sale web apps · Dashboards that explain your numbers · REST APIs that connect your tools · Laravel, Django, React, Flutter">
-</p>
+<img src="assets/header.svg" alt="Ángel Abril, software developer in Neiva, Colombia: inventory and point-of-sale web apps, dashboards and REST APIs with Laravel, Django, React and Flutter" width="100%">
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open_to-freelance_work-3d6bff?style=for-the-badge" alt="Open to freelance work">
   <img src="https://img.shields.io/badge/Neiva,_Colombia-UTC--5_·_remote-141824?style=for-the-badge" alt="Neiva, Colombia, UTC-5, remote">
   <a href="https://www.linkedin.com/in/angel-nicolas-abril-b48019238"><img src="https://img.shields.io/badge/LinkedIn-Ángel_Abril-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Ángel Abril on LinkedIn"></a>
+  <img src="https://komarev.com/ghpvc/?username=AngelAbrilq&color=3d6bff&style=for-the-badge&label=Profile+views" alt="Profile views">
 </p>
 
-# Ángel Abril
+## Hi, I am Ángel 👋
 
 I build web applications for inventory management, cash flow tracking and IoT monitoring: the screens a business uses every day, the API behind them and the database that keeps the numbers right. Based in Neiva, Colombia, working remotely.
 
@@ -59,6 +56,20 @@ Daily: PHP · Laravel, Python · Django REST Framework, JavaScript · React · N
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/stats-dark.svg">
+    <img src="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/stats-light.svg" alt="My GitHub stats: commits, pull requests, repositories and contributions in the last year" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/streak-dark.svg">
+    <img src="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/streak-light.svg" alt="My contribution streak: total contributions, current streak and longest streak" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/languages-dark.svg">
     <img src="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/languages-light.svg" alt="Share of each language across my repositories" width="100%">
   </picture>
@@ -78,7 +89,7 @@ Daily: PHP · Laravel, Python · Django REST Framework, JavaScript · React · N
   </picture>
 </p>
 
-<sub>These cards are drawn by a GitHub Action in this repository every day, so they never depend on an outside server.</sub>
+<sub>All of these cards, the header animation aside, are drawn by a GitHub Action in this repository every day, so they never depend on an outside server.</sub>
 
 ## Education
 
