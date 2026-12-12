@@ -50,7 +50,7 @@ An ESP32 node reads pH, temperature and turbidity and sends them to a Django RES
 ## Tech I use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,py,django,js,react,nodejs,express,flutter,dart,html,css,tailwind,mysql,mongodb,sqlite,java,ruby,cpp,arduino,docker,git,github,linux&perline=12" alt="PHP, Laravel, Python, Django, JavaScript, React, Node.js, Express, Flutter, Dart, HTML, CSS, Tailwind CSS, MySQL, MongoDB, SQLite, Java, Ruby, C++, Arduino, Docker, Git, GitHub, Linux">
+  <img src="https://skillicons.dev/icons?i=php,laravel,py,django,js,react,nodejs,express,flutter,dart,html,css,tailwind,mysql,mongodb,sqlite,java,ruby,cpp,arduino,docker,git,github,linux&perline=8" alt="PHP, Laravel, Python, Django, JavaScript, React, Node.js, Express, Flutter, Dart, HTML, CSS, Tailwind CSS, MySQL, MongoDB, SQLite, Java, Ruby, C++, Arduino, Docker, Git, GitHub, Linux">
 </p>
 
 Daily: PHP · Laravel, Python · Django REST Framework, JavaScript · React · Node.js, Flutter, MySQL. Also studied: Java and Ruby.
@@ -60,11 +60,14 @@ Daily: PHP · Laravel, Python · Django REST Framework, JavaScript · React · N
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/languages-dark.svg">
-    <img src="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/languages-light.svg" alt="Share of each language across my repositories" width="49%">
+    <img src="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/languages-light.svg" alt="Share of each language across my repositories" width="100%">
   </picture>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/activity-dark.svg">
-    <img src="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/activity-light.svg" alt="My contributions per month over the last 12 months" width="49%">
+    <img src="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/activity-light.svg" alt="My contributions per month over the last 12 months" width="100%">
   </picture>
 </p>
 
