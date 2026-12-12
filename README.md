@@ -1,8 +1,25 @@
 <img src="assets/header.png" alt="Ángel Abril — I build web apps for inventory, data dashboards and API integrations" width="100%">
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3D6BFF&center=true&vCenter=true&width=720&lines=Inventory+%26+point-of-sale+web+apps;Dashboards+that+explain+your+numbers;REST+APIs+that+connect+your+tools;Laravel+%C2%B7+Django+%C2%B7+React+%C2%B7+Flutter" alt="Inventory and point-of-sale web apps · Dashboards that explain your numbers · REST APIs that connect your tools · Laravel, Django, React, Flutter">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to-freelance_work-3d6bff?style=for-the-badge" alt="Open to freelance work">
+  <img src="https://img.shields.io/badge/Neiva,_Colombia-UTC--5_·_remote-141824?style=for-the-badge" alt="Neiva, Colombia, UTC-5, remote">
+  <a href="https://www.linkedin.com/in/angel-nicolas-abril-b48019238"><img src="https://img.shields.io/badge/LinkedIn-Ángel_Abril-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Ángel Abril on LinkedIn"></a>
+</p>
+
 # Ángel Abril
 
-I build web applications for inventory management, cash flow tracking and IoT monitoring: the screens a business uses every day, the API behind them and the database that keeps the numbers right. Based in Pitalito, Colombia, working remotely.
+I build web applications for inventory management, cash flow tracking and IoT monitoring: the screens a business uses every day, the API behind them and the database that keeps the numbers right. Based in Neiva, Colombia, working remotely.
+
+### What I can build for you
+
+- **Inventory and point-of-sale apps:** products, stock movements, purchases, sales, cash register and reports.
+- **Dashboards:** charts, filters and exports that show what is happening in your business.
+- **APIs and integrations:** REST APIs that connect web apps, mobile apps, databases and devices.
+- **Mobile apps:** Flutter apps that talk to your back end.
 
 ## Selected projects
 
@@ -18,26 +35,54 @@ How can a small store know why its stock is what it is? Every sale, purchase, re
 
 <a href="https://github.com/AngelAbrilq/Sigmap_aqua"><img src="assets/sigmap-aqua.png" alt="SIGMAP Aqua: an ESP32 node sends pH, temperature and turbidity to a Django REST API, and a dashboard shows the status of each pond" width="100%"></a>
 
-An ESP32 node reads pH, temperature and turbidity and sends them to a Django REST API, which validates each reading, classifies the water as normal, at risk or critical, opens alerts and feeds a live dashboard. Academic team project at SENA: I lead the team and built the backend API and the ESP32 ingestion firmware.
+An ESP32 node reads pH, temperature and turbidity and sends them to a Django REST API, which validates each reading, classifies the water as normal, at risk or critical, opens alerts and feeds a live dashboard. Academic team project at SENA: I lead the team, designed the database and built the backend API and the ESP32 ingestion firmware.
 
 **Built with** Python, Django REST Framework, MySQL, Chart.js and ESP32 (C++). The screenshot uses a simulated node and sample data.
 
+### More work
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Sistema Boutique](https://github.com/AngelAbrilq/sistema-boutique) | Clothing store system: inventory, categories, suppliers, sales, receipts and reports, with a web back end and an HTTP API used by an Android app | PHP (MVC), MySQL, Flutter |
+| [Mega Uni Store MVP](https://github.com/AngelAbrilq/mega-uni-store-mvp_React) | Single-page app with a typed stock ledger and income and expense tracking, behind a JSON API with JWT login | React, Tailwind CSS, Node.js, Express, MongoDB |
+| [Sistema Invent 26](https://github.com/AngelAbrilq/Sistema_invent26) | Inventory web app with users, roles and suppliers | Laravel, MySQL, Docker |
+
 ## Tech I use
 
-| For | Tools |
-|---|---|
-| Web apps and back ends | PHP · Laravel, Python · Django REST Framework, JavaScript · Node.js |
-| Interfaces | React, Blade, Tailwind CSS, Chart.js |
-| Data | MySQL, MongoDB |
-| IoT | ESP32 (Arduino C++) |
-| Also | Java, Ruby, Git |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,py,django,js,react,nodejs,express,flutter,dart,html,css,tailwind,mysql,mongodb,sqlite,java,ruby,cpp,arduino,docker,git,github,linux&perline=12" alt="PHP, Laravel, Python, Django, JavaScript, React, Node.js, Express, Flutter, Dart, HTML, CSS, Tailwind CSS, MySQL, MongoDB, SQLite, Java, Ruby, C++, Arduino, Docker, Git, GitHub, Linux">
+</p>
+
+Daily: PHP · Laravel, Python · Django REST Framework, JavaScript · React · Node.js, Flutter, MySQL. Also studied: Java and Ruby.
+
+## On GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/languages-light.svg" alt="Share of each language across my repositories" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/activity-dark.svg">
+    <img src="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/activity-light.svg" alt="My contributions per month over the last 12 months" width="49%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/AngelAbrilq/AngelAbrilq/output/snake-light.svg" alt="A snake eating my contribution graph" width="100%">
+  </picture>
+</p>
+
+<sub>These cards are drawn by a GitHub Action in this repository every day, so they never depend on an outside server.</sub>
 
 ## Education
 
-- **Técnico en Programación de Software** (Software Programming Technician), SENA, Colombia, 2024.
 - **Tecnólogo en Análisis y Desarrollo de Software** (Software Analysis and Development Technologist), SENA, in progress.
-- SENA courses: web page design with PHP and MySQL, implementation of AI solutions, English Does Work – Level 2.
+- **Técnico en Programación de Software** (Software Programming Technician), SENA, Colombia, 2024.
+- SENA courses: web page design with PHP and MySQL, implementation of AI solutions, English Does Work levels 1 to 14.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/angel-nicolas-abril-b48019238)
+Let's talk about your project on [LinkedIn](https://www.linkedin.com/in/angel-nicolas-abril-b48019238).
