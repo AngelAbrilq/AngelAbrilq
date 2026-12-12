@@ -95,7 +95,7 @@ Daily: PHP · Laravel, Python · Django REST Framework, JavaScript · React · N
 
 - **Tecnólogo en Análisis y Desarrollo de Software** (Software Analysis and Development Technologist), SENA, in progress.
 - **Técnico en Programación de Software** (Software Programming Technician), SENA, Colombia, 2024.
-- SENA courses: web page design with PHP and MySQL, implementation of AI solutions, English Does Work levels 1 to 14.
+- SENA courses: web page design with PHP and MySQL, implementation of AI solutions, English Does Work Level 2.
 
 ## Contact
 
