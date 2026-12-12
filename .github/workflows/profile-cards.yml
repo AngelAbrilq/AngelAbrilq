@@ -13,9 +13,15 @@ on:
 permissions:
   contents: write
 
+# Una sola publicación a la vez en la rama output.
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
