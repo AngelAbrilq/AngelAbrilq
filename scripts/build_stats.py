@@ -4,7 +4,7 @@ Mismo enfoque que build_cards.py: API GraphQL con el token de la Action, sin
 servidores externos. Las animaciones son CSS dentro del SVG (GitHub las respeta).
 Uso: GITHUB_TOKEN=... python scripts/build_stats.py <usuario> <carpeta_salida>
 """
-import json, os, sys, urllib.request
+import json, os, sys, time, urllib.error, urllib.request
 from datetime import date, timedelta
 
 USER, OUT = sys.argv[1], sys.argv[2]
@@ -16,7 +16,21 @@ QUERY = """query($u:String!){user(login:$u){ name followers{totalCount}
 req = urllib.request.Request("https://api.github.com/graphql",
     data=json.dumps({"query": QUERY, "variables": {"u": USER}}).encode(),
     headers={"Authorization": f"bearer {os.environ['GITHUB_TOKEN']}", "Content-Type": "application/json"})
-u = json.load(urllib.request.urlopen(req))["data"]["user"]
+def graphql(req, intentos=3):
+    """La API a veces responde 502/503 o sin datos; reintenta antes de fallar."""
+    for n in range(intentos):
+        try:
+            r = json.load(urllib.request.urlopen(req, timeout=30))
+            if r.get("data") and r["data"].get("user"):
+                return r["data"]["user"]
+            error = r.get("errors")
+        except (urllib.error.URLError, TimeoutError) as e:
+            error = e
+        if n < intentos - 1:
+            time.sleep(5 * (n + 1))
+    sys.exit(f"GitHub API sin datos tras {intentos} intentos: {error}")
+
+u = graphql(req)
 cc = u["contributionsCollection"]
 cal = cc["contributionCalendar"]
 

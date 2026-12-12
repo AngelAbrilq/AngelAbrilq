@@ -3,7 +3,7 @@
 Sin dependencias: usa la API GraphQL de GitHub con el token de la Action.
 Uso: GITHUB_TOKEN=... python scripts/build_cards.py <usuario> <carpeta_salida>
 """
-import json, os, sys, urllib.request
+import json, os, sys, time, urllib.error, urllib.request
 from collections import Counter, OrderedDict
 from datetime import date
 
@@ -18,7 +18,21 @@ QUERY = """query($u:String!){user(login:$u){
 req = urllib.request.Request("https://api.github.com/graphql",
     data=json.dumps({"query": QUERY, "variables": {"u": USER}}).encode(),
     headers={"Authorization": f"bearer {TOKEN}", "Content-Type": "application/json"})
-data = json.load(urllib.request.urlopen(req))["data"]["user"]
+def graphql(req, intentos=3):
+    """La API a veces responde 502/503 o sin datos; reintenta antes de fallar."""
+    for n in range(intentos):
+        try:
+            r = json.load(urllib.request.urlopen(req, timeout=30))
+            if r.get("data") and r["data"].get("user"):
+                return r["data"]["user"]
+            error = r.get("errors")
+        except (urllib.error.URLError, TimeoutError) as e:
+            error = e
+        if n < intentos - 1:
+            time.sleep(5 * (n + 1))
+    sys.exit(f"GitHub API sin datos tras {intentos} intentos: {error}")
+
+data = graphql(req)
 
 THEMES = {
     "dark":  dict(bg="#0b0d12", panel="#141824", line="#232a3b", text="#e6e9f2", soft="#9aa3b8", accent="#3d6bff"),
