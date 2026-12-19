@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="200" viewBox="0 0 495 200" role="img" aria-labelledby="t">
+<title id="t">Languages across my repositories</title>
+<rect x="0.5" y="0.5" width="494" height="199" rx="14" fill="#0b0d12" stroke="#232a3b"/>
+<text x="24" y="38" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:17px;font-weight:700" fill="#e6e9f2">Languages I ship with</text>
+<text x="471" y="38" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#9aa3b8">share per repository, equal weight</text>
+<clipPath id="c"><rect x="24" y="56" width="447" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
+<rect x="24.00" y="56" width="123.89" height="10" fill="#4F5D95"/>
+<rect x="147.39" y="56" width="88.67" height="10" fill="#f1e05a"/>
+<rect x="235.56" y="56" width="76.53" height="10" fill="#e34c26"/>
+<rect x="311.59" y="56" width="69.76" height="10" fill="#3572A5"/>
+<rect x="380.85" y="56" width="39.22" height="10" fill="#00B4AB"/>
+<rect x="419.57" y="56" width="24.17" height="10" fill="#663399"/>
+<rect x="443.24" y="56" width="20.30" height="10" fill="#f7523f"/>
+<rect x="463.05" y="56" width="7.04" height="10" fill="#f34b7d"/>
+</g>
+<circle cx="29" cy="92" r="5" fill="#4F5D95"/><text x="42" y="96" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:13px" fill="#e6e9f2">PHP<tspan dx="6" fill="#9aa3b8">27.6%</tspan></text>
+<circle cx="259" cy="92" r="5" fill="#f1e05a"/><text x="272" y="96" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:13px" fill="#e6e9f2">JavaScript<tspan dx="6" fill="#9aa3b8">19.7%</tspan></text>
+<circle cx="29" cy="116" r="5" fill="#e34c26"/><text x="42" y="120" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:13px" fill="#e6e9f2">HTML<tspan dx="6" fill="#9aa3b8">17.0%</tspan></text>
+<circle cx="259" cy="116" r="5" fill="#3572A5"/><text x="272" y="120" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:13px" fill="#e6e9f2">Python<tspan dx="6" fill="#9aa3b8">15.5%</tspan></text>
+<circle cx="29" cy="140" r="5" fill="#00B4AB"/><text x="42" y="144" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:13px" fill="#e6e9f2">Dart<tspan dx="6" fill="#9aa3b8">8.7%</tspan></text>
+<circle cx="259" cy="140" r="5" fill="#663399"/><text x="272" y="144" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:13px" fill="#e6e9f2">CSS<tspan dx="6" fill="#9aa3b8">5.3%</tspan></text>
+<circle cx="29" cy="164" r="5" fill="#f7523f"/><text x="42" y="168" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:13px" fill="#e6e9f2">Blade<tspan dx="6" fill="#9aa3b8">4.4%</tspan></text>
+<circle cx="259" cy="164" r="5" fill="#f34b7d"/><text x="272" y="168" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:13px" fill="#e6e9f2">C++<tspan dx="6" fill="#9aa3b8">1.5%</tspan></text>
+</svg>

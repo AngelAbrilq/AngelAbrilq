@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="210" viewBox="0 0 495 210" role="img" aria-labelledby="t">
+<title id="t">Ángel Abril's GitHub stats: 148 contributions in the last year</title>
+<style>
+.f{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.h{font-size:17px;font-weight:700}.l{font-size:13.5px}.v{font-size:13.5px;font-weight:700}
+.big{font-size:28px;font-weight:800}.cap{font-size:12px}
+.row{opacity:0;animation:in .5s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+.ring{stroke-dasharray:289.0;stroke-dashoffset:289.0;animation:fill 1.4s cubic-bezier(.2,.7,.2,1) .3s forwards}
+@keyframes fill{to{stroke-dashoffset:260.5}}
+.pop{opacity:0;animation:pop .6s ease-out .9s forwards}
+@keyframes pop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:.8}}
+@media (prefers-reduced-motion:reduce){.row,.ring,.pop{animation:none;opacity:1;stroke-dashoffset:260.5}.pulse{animation:none}}
+</style>
+<rect x=".5" y=".5" width="494" height="209" rx="14" fill="#ffffff" stroke="#dde2ee"/>
+<text x="24" y="38" class="f h" fill="#111827">Ángel Abril's GitHub stats</text>
+<g class="row" style="animation-delay:0.15s"><g transform="translate(24 54)"><path d="M8 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM0 8h5M11 8h5" fill="none" stroke="#2447c9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="50" y="66" class="f l" fill="#111827">Commits in the last year:</text><text x="300" y="66" class="f v" text-anchor="end" fill="#111827">133</text></g>
+<g class="row" style="animation-delay:0.27s"><g transform="translate(24 77)"><path d="M4 3v10M4 3a1.5 1.5 0 1 0 0-.01M12 13a1.5 1.5 0 1 0 0 .01M12 11.5V6a2 2 0 0 0-2-2H7m1.5-2L7 4l1.5 2" fill="none" stroke="#2447c9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="50" y="89" class="f l" fill="#111827">Pull requests:</text><text x="300" y="89" class="f v" text-anchor="end" fill="#111827">5</text></g>
+<g class="row" style="animation-delay:0.39s"><g transform="translate(24 100)"><path d="M3 2.5A1.5 1.5 0 0 1 4.5 1H13v11H4.5A1.5 1.5 0 0 0 3 13.5v-11ZM3 13.5A1.5 1.5 0 0 0 4.5 15H13v-3" fill="none" stroke="#2447c9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="50" y="112" class="f l" fill="#111827">Public repositories:</text><text x="300" y="112" class="f v" text-anchor="end" fill="#111827">9</text></g>
+<g class="row" style="animation-delay:0.51s"><g transform="translate(24 123)"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM8 7v.01" fill="none" stroke="#2447c9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="50" y="135" class="f l" fill="#111827">Repositories I committed to:</text><text x="300" y="135" class="f v" text-anchor="end" fill="#111827">11</text></g>
+<g class="row" style="animation-delay:0.63s"><g transform="translate(24 146)"><path d="M2 3h12v11H2ZM2 6.5h12M5.5 1.5v3M10.5 1.5v3" fill="none" stroke="#2447c9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="50" y="158" class="f l" fill="#111827">Days with contributions:</text><text x="300" y="158" class="f v" text-anchor="end" fill="#111827">36</text></g>
+<g class="row" style="animation-delay:0.75s"><g transform="translate(24 169)"><path d="M8 1.5l2 4.2 4.5.6-3.3 3.1.8 4.5L8 11.7l-4 2.2.8-4.5L1.5 6.3 6 5.7Z" fill="none" stroke="#2447c9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="50" y="181" class="f l" fill="#111827">Longest streak (days):</text><text x="300" y="181" class="f v" text-anchor="end" fill="#111827">4</text></g>
+<circle cx="400" cy="112" r="55" fill="none" stroke="#2447c9" stroke-width="1.5" class="pulse"/>
+<circle cx="400" cy="112" r="46" fill="none" stroke="#e8ecf6" stroke-width="9"/>
+<circle cx="400" cy="112" r="46" fill="none" stroke="#2447c9" stroke-width="9" stroke-linecap="round" class="ring" transform="rotate(-90 400 112)"/>
+<g class="pop" style="transform-origin:400px 112px"><text x="400" y="118" text-anchor="middle" class="f big" fill="#111827">148</text><text x="400" y="136" text-anchor="middle" class="f cap" fill="#4b5563">contributions</text></g>
+<text x="400" y="188" text-anchor="middle" class="f cap" fill="#4b5563">active 36 of 365 days</text>
+</svg>
